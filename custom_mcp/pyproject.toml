@@ -5,8 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "anthropic>=0.84.0",
     "beautifulsoup4>=4.14.3",
     "fastmcp>=3.0.2",
+    "groq>=1.0.0",
     "httpx>=0.28.1",
     "lxml>=6.0.2",
     "mcp[cli]>=1.26.0",
