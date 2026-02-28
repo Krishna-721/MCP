@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "Demo MCP Server": {
+            "command": "uv",
+            "args": [
+                "run",
+                "server_client/server.py"
+            ],
+            "env": {}
+        }
+    }
+}
